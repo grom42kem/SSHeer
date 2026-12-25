@@ -219,6 +219,14 @@ ditto "build/SSHeer.app" "/Applications/SSHeer.app"
 
 The icon is already generated (`Resources/AppIcon.icns`). To recreate it, use `scripts/make_icon.py` (needs Pillow and numpy) and `iconutil`.
 
+The styled release disk image is built with:
+
+```bash
+./scripts/make_dmg.sh
+```
+
+It uses the custom background in `Resources/dmg/` (recreate it with `scripts/make_dmg_background.py`) and writes `release/SSHeer-<version>/SSHeer-<version>.dmg`. Finder is used to store the window size, icon positions and background image in the image's `.DS_Store`.
+
 ```bash
 swift test
 ```

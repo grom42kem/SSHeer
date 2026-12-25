@@ -16,6 +16,7 @@ xcuserdata/
 # Build output and release artifacts
 build/
 dist/
+release/
 *.app/
 *.dmg
 *.xcarchive

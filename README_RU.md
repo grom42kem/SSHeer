@@ -219,6 +219,14 @@ ditto "build/SSHeer.app" "/Applications/SSHeer.app"
 
 Иконка уже сгенерирована (`Resources/AppIcon.icns`). Пересоздать её можно скриптом `scripts/make_icon.py` (нужны Pillow и numpy) и `iconutil`.
 
+Стилизованный установочный образ собирается командой:
+
+```bash
+./scripts/make_dmg.sh
+```
+
+Скрипт использует фон из `Resources/dmg/` (пересоздаётся командой `scripts/make_dmg_background.py`) и записывает `release/SSHeer-<version>/SSHeer-<version>.dmg`. Через Finder в `.DS_Store` образа сохраняются размер окна, позиции иконок и фоновая картинка.
+
 ```bash
 swift test
 ```
