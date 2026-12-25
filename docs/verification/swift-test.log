@@ -1,0 +1,112 @@
+Building for debugging...
+[2 / 20]
+[3 / 21] TunnelCore
+[6 / 10] SSHeer-product
+[9 / 13] SSHeer-product
+Build complete! (1,09 с)
+Test Suite 'All tests' started at 2026-12-25 06:57:09.902.
+Test Suite 'TunnelCoreTests.xctest' started at 2026-12-25 06:57:09.903.
+Test Suite 'DomainRuleTests' started at 2026-12-25 06:57:09.903.
+Test Case '-[TunnelCoreTests.DomainRuleTests testExactDomainNormalizationAndMatching]' started.
+Test Case '-[TunnelCoreTests.DomainRuleTests testExactDomainNormalizationAndMatching]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.DomainRuleTests testInvalidRulesAreRejected]' started.
+Test Case '-[TunnelCoreTests.DomainRuleTests testInvalidRulesAreRejected]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.DomainRuleTests testIPAndCIDRRules]' started.
+Test Case '-[TunnelCoreTests.DomainRuleTests testIPAndCIDRRules]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.DomainRuleTests testWildcardMatchesAnySubdomainDepthButNotApex]' started.
+Test Case '-[TunnelCoreTests.DomainRuleTests testWildcardMatchesAnySubdomainDepthButNotApex]' passed (0.000 seconds).
+Test Suite 'DomainRuleTests' passed at 2026-12-25 06:57:09.904.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'HTTPProxyParserTests' started at 2026-12-25 06:57:09.904.
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testAbsoluteGetIsRewrittenToOriginFormAndConnectionIsClosed]' started.
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testAbsoluteGetIsRewrittenToOriginFormAndConnectionIsClosed]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testConnectWithIPv6AndPort]' started.
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testConnectWithIPv6AndPort]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testConnectWithoutHostHeaderIsAccepted]' started.
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testConnectWithoutHostHeaderIsAccepted]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testMalformedRequestsAreRejected]' started.
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testMalformedRequestsAreRejected]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testOriginFormUsesHostHeader]' started.
+Test Case '-[TunnelCoreTests.HTTPProxyParserTests testOriginFormUsesHostHeader]' passed (0.000 seconds).
+Test Suite 'HTTPProxyParserTests' passed at 2026-12-25 06:57:09.905.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'LanguageAndCompatibilityTests' started at 2026-12-25 06:57:09.905.
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testFirstSupportedSystemLanguageIsUsed]' started.
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testFirstSupportedSystemLanguageIsUsed]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testInlineTranslationFollowsCurrentLanguage]' started.
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testInlineTranslationFollowsCurrentLanguage]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testSelectedAppDecodesLegacyDocumentWithoutRoutingMode]' started.
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testSelectedAppDecodesLegacyDocumentWithoutRoutingMode]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testUnsupportedSystemLanguageFallsBackToEnglish]' started.
+Test Case '-[TunnelCoreTests.LanguageAndCompatibilityTests testUnsupportedSystemLanguageFallsBackToEnglish]' passed (0.000 seconds).
+Test Suite 'LanguageAndCompatibilityTests' passed at 2026-12-25 06:57:09.906.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'ProxyConcurrencyTests' started at 2026-12-25 06:57:09.906.
+Test Case '-[TunnelCoreTests.ProxyConcurrencyTests testRelaysMoreConnectionsThanTheDispatchWorkerLimit]' started.
+Test Case '-[TunnelCoreTests.ProxyConcurrencyTests testRelaysMoreConnectionsThanTheDispatchWorkerLimit]' passed (0.286 seconds).
+Test Suite 'ProxyConcurrencyTests' passed at 2026-12-25 06:57:10.192.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.286 (0.286) seconds
+Test Suite 'ProxyIntegrationTests' started at 2026-12-25 06:57:10.192.
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testBlockedConnectAndSOCKSRequestsAreRejectedWithoutUsingUpstream]' started.
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testBlockedConnectAndSOCKSRequestsAreRejectedWithoutUsingUpstream]' passed (0.413 seconds).
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testConnectAndSOCKS5InboundProtocolsReachUpstream]' started.
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testConnectAndSOCKS5InboundProtocolsReachUpstream]' passed (0.323 seconds).
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testDomainRulesAndSelectionUpdateLiveWithoutRestart]' started.
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testDomainRulesAndSelectionUpdateLiveWithoutRestart]' passed (0.349 seconds).
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testKillSwitchBlocksAndResumesAsTunnelAvailabilityChanges]' started.
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testKillSwitchBlocksAndResumesAsTunnelAvailabilityChanges]' passed (0.331 seconds).
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testSitesModeTunnelsMatchingHostAndSendsUnmatchedHostDirect]' started.
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testSitesModeTunnelsMatchingHostAndSendsUnmatchedHostDirect]' passed (0.328 seconds).
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testTrafficCountersCountTunnelBytesInBothDirectionsAndSkipDirect]' started.
+Test Case '-[TunnelCoreTests.ProxyIntegrationTests testTrafficCountersCountTunnelBytesInBothDirectionsAndSkipDirect]' passed (0.320 seconds).
+Test Suite 'ProxyIntegrationTests' passed at 2026-12-25 06:57:12.260.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 2.064 (2.068) seconds
+Test Suite 'RoutingPolicyTests' started at 2026-12-25 06:57:12.260.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testEachApplicationCanUseItsOwnRoutingMode]' started.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testEachApplicationCanUseItsOwnRoutingMode]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testFullModeRoutesEverySelectedAppRequestToTunnel]' started.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testFullModeRoutesEverySelectedAppRequestToTunnel]' passed (0.001 seconds).
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testKillSwitchBlocksOnlyTrafficThatWouldUseTunnel]' started.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testKillSwitchBlocksOnlyTrafficThatWouldUseTunnel]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testRuleChangesApplyImmediately]' started.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testRuleChangesApplyImmediately]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testSitesModeOnlyTunnelsMatchingHostsWhenAvailable]' started.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testSitesModeOnlyTunnelsMatchingHostsWhenAvailable]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testUnselectedAppsAlwaysGoDirect]' started.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testUnselectedAppsAlwaysGoDirect]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testWithoutKillSwitchTrafficFallsBackToDirectWhenTunnelIsDown]' started.
+Test Case '-[TunnelCoreTests.RoutingPolicyTests testWithoutKillSwitchTrafficFallsBackToDirectWhenTunnelIsDown]' passed (0.000 seconds).
+Test Suite 'RoutingPolicyTests' passed at 2026-12-25 06:57:12.264.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'SSHExplainTests' started at 2026-12-25 06:57:12.264.
+Test Case '-[TunnelCoreTests.SSHExplainTests testAuthenticationFailureIsFatal]' started.
+Test Case '-[TunnelCoreTests.SSHExplainTests testAuthenticationFailureIsFatal]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.SSHExplainTests testHostKeyFailureIsFatal]' started.
+Test Case '-[TunnelCoreTests.SSHExplainTests testHostKeyFailureIsFatal]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.SSHExplainTests testKeyPermissionsFailureIsFatal]' started.
+Test Case '-[TunnelCoreTests.SSHExplainTests testKeyPermissionsFailureIsFatal]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.SSHExplainTests testNetworkFailureIsRetryable]' started.
+Test Case '-[TunnelCoreTests.SSHExplainTests testNetworkFailureIsRetryable]' passed (0.000 seconds).
+Test Suite 'SSHExplainTests' passed at 2026-12-25 06:57:12.265.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SystemProxyParserTests' started at 2026-12-25 06:57:12.265.
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testAutoProxyParser]' started.
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testAutoProxyParser]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testBackupRoundTripKeepsISO8601Date]' started.
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testBackupRoundTripKeepsISO8601Date]' passed (0.006 seconds).
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testBypassDomainsParser]' started.
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testBypassDomainsParser]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testProxySettingParser]' started.
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testProxySettingParser]' passed (0.000 seconds).
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testServiceOrderParser]' started.
+Test Case '-[TunnelCoreTests.SystemProxyParserTests testServiceOrderParser]' passed (0.000 seconds).
+Test Suite 'SystemProxyParserTests' passed at 2026-12-25 06:57:12.273.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+Test Suite 'TunnelCoreTests.xctest' passed at 2026-12-25 06:57:12.273.
+	 Executed 36 tests, with 0 failures (0 unexpected) in 2.362 (2.370) seconds
+Test Suite 'All tests' passed at 2026-12-25 06:57:12.273.
+	 Executed 36 tests, with 0 failures (0 unexpected) in 2.362 (2.371) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

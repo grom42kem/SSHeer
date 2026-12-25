@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager / Xcode
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Build output and release artifacts
+build/
+dist/
+*.app/
+*.dmg
+*.xcarchive
+*.zip
+
+# Secrets and local credentials — never commit these
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.mobileprovision
+id_rsa
+id_ed25519
+
+# Logs and temporary files
+*.log
+/tmp/
+*.swp
+*~
+!docs/verification/*.log

@@ -1,0 +1,57 @@
+{
+  "checks" : {
+    "connectedAndProxyApplied" : true,
+    "listedSiteUsesTunnelAndCountsBytes" : true
+  },
+  "curlInitial" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "finalState" : "connected",
+  "networkBefore" : {
+    "bypass" : "*.local\n169.254\/16",
+    "discovery" : "Auto Proxy Discovery: Off",
+    "pac" : "URL: (null)\nEnabled: No",
+    "secure" : "Enabled: No\nServer: 192.168.50.10\nPort: 8080\nAuthenticated Proxy Enabled: 0",
+    "socks" : "Enabled: No\nServer: 127.0.0.1\nPort: 1080\nAuthenticated Proxy Enabled: 0",
+    "web" : "Enabled: No\nServer: 192.168.50.10\nPort: 8080\nAuthenticated Proxy Enabled: 0"
+  },
+  "phase" : "quit-while-connected",
+  "proxyPort" : 55119,
+  "scutilActive" : {
+    "ExceptionsList" : "<array> {",
+    "FTPPassive" : "1",
+    "HTTPEnable" : "1",
+    "HTTPPort" : "55119",
+    "HTTPProxy" : "127.0.0.1",
+    "HTTPSEnable" : "1",
+    "HTTPSPort" : "55119",
+    "HTTPSProxy" : "127.0.0.1",
+    "ProxyAutoConfigEnable" : "0",
+    "ProxyAutoDiscoveryEnable" : "0",
+    "SOCKSEnable" : "1",
+    "SOCKSPort" : "55119",
+    "SOCKSProxy" : "127.0.0.1"
+  },
+  "scutilBefore" : {
+    "ExceptionsList" : "<array> {",
+    "FTPPassive" : "1",
+    "HTTPEnable" : "0",
+    "HTTPSEnable" : "0",
+    "ProxyAutoConfigEnable" : "0",
+    "ProxyAutoDiscoveryEnable" : "0",
+    "SOCKSEnable" : "0"
+  },
+  "service" : "Wi-Fi",
+  "stateAfterConnect" : "connected",
+  "statsAfterFirstTunnel" : {
+    "blocked" : 0,
+    "bytesIn" : "4904",
+    "bytesOut" : "585",
+    "direct" : 0,
+    "failed" : 0,
+    "tunnel" : 1
+  },
+  "success" : true
+}

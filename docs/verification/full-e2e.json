@@ -1,0 +1,201 @@
+{
+  "checks" : {
+    "allTrafficModeAppliesOnlyToSelectedApp" : true,
+    "connectedAndProxyApplied" : true,
+    "directTrafficDoesNotIncreaseTunnelBytes" : true,
+    "domainAddedLiveWithoutReconnect" : true,
+    "killSwitchStaysArmedAfterTunnelLoss" : true,
+    "listedSiteUsesTunnelAndCountsBytes" : true,
+    "macOSSystemProxyUsedByPython" : true,
+    "modeSwitchKeepsSameTunnel" : true,
+    "newDomainUsesTunnelImmediately" : true,
+    "noStraySSHAfterDisconnect" : true,
+    "proxySettingsRestoredAndBackupCleared" : true,
+    "siteModeBlocksOnlyListedSitesWhenDown" : true,
+    "switchingBackToSiteModeIsLive" : true,
+    "tunnelRecoversAfterRetry" : true,
+    "unlistedSiteGoesDirect" : true
+  },
+  "curlAfterAdd" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "curlAfterRetry" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "curlBlocked1" : {
+    "http" : "000",
+    "status" : 56,
+    "stderr" : "curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  "curlBlocked2" : {
+    "http" : "000",
+    "status" : 56,
+    "stderr" : "curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  "curlInitial" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "curlUnlisted" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "curlUnlistedAfterAllMode" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "curlUnlistedAfterSitesMode" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "curlUnlistedWhileDown" : {
+    "http" : "200",
+    "status" : 0,
+    "stderr" : ""
+  },
+  "domainAdded" : true,
+  "finalState" : "disconnected",
+  "finalStats" : {
+    "blocked" : 2,
+    "bytesIn" : "24748",
+    "bytesOut" : "2760",
+    "direct" : 3,
+    "failed" : 0,
+    "tunnel" : 5
+  },
+  "modeAfterSwitch" : "all",
+  "networkAfter" : {
+    "bypass" : "*.local\n169.254\/16",
+    "discovery" : "Auto Proxy Discovery: Off",
+    "pac" : "URL: (null)\nEnabled: No",
+    "secure" : "Enabled: No\nServer: 192.168.50.10\nPort: 8080\nAuthenticated Proxy Enabled: 0",
+    "socks" : "Enabled: No\nServer: 127.0.0.1\nPort: 1080\nAuthenticated Proxy Enabled: 0",
+    "web" : "Enabled: No\nServer: 192.168.50.10\nPort: 8080\nAuthenticated Proxy Enabled: 0"
+  },
+  "networkBefore" : {
+    "bypass" : "*.local\n169.254\/16",
+    "discovery" : "Auto Proxy Discovery: Off",
+    "pac" : "URL: (null)\nEnabled: No",
+    "secure" : "Enabled: No\nServer: 192.168.50.10\nPort: 8080\nAuthenticated Proxy Enabled: 0",
+    "socks" : "Enabled: No\nServer: 127.0.0.1\nPort: 1080\nAuthenticated Proxy Enabled: 0",
+    "web" : "Enabled: No\nServer: 192.168.50.10\nPort: 8080\nAuthenticated Proxy Enabled: 0"
+  },
+  "proxyPort" : 55077,
+  "recentLogs" : [
+    "SSH Tunnel started. Profile: \/tmp\/sshtunnel-e2e\/data",
+    "System proxy for “Wi-Fi” → 127.0.0.1:55077.",
+    "App routing: 0 all traffic, 2 listed sites only; leak protection on.",
+    "SSH: connecting to grom@127.0.0.1:22222 (key: client_key)…",
+    "SSH: Warning: Permanently added '[127.0.0.1]:22222' (ED25519) to the list of known hosts.",
+    "SSH: Authenticated to 127.0.0.1 ([127.0.0.1]:22222) using \"publickey\".",
+    "SSH tunnel is up: grom@127.0.0.1:22222. SOCKS5 → 127.0.0.1:55078.",
+    "curl: example.com:443 → Through tunnel · rule example.com.",
+    "curl: example.org:443 → Direct · not listed · application selected, site not in the list.",
+    "Rule example.org added — applied without reconnecting.",
+    "curl: example.org:443 → Through tunnel · rule example.org.",
+    "Mode for “curl”: “All traffic”. Applied without reconnecting.",
+    "curl: example.net:443 → Through tunnel · All traffic mode.",
+    "Mode for “curl”: “Listed sites only”. Applied without reconnecting.",
+    "curl: example.net:443 → Direct · not listed · application selected, site not in the list.",
+    "SSH: Transferred: sent 5976, received 18768 bytes, in 3.7 seconds",
+    "SSH: Bytes per second: sent 1609.3, received 5054.2",
+    "SSH connection lost: SSH connection closed.",
+    "curl: example.com:443 → Blocked · tunnel unavailable · leak protection.",
+    "curl: example.org:443 → Blocked · tunnel unavailable · leak protection.",
+    "curl: example.net:443 → Direct · not listed · application selected, site not in the list.",
+    "SSH: connecting to grom@127.0.0.1:22222 (key: client_key)…",
+    "SSH: Authenticated to 127.0.0.1 ([127.0.0.1]:22222) using \"publickey\".",
+    "SSH tunnel is up: grom@127.0.0.1:22222. SOCKS5 → 127.0.0.1:55101.",
+    "curl: example.com:443 → Through tunnel · rule example.com.",
+    "Python helper: example.com:443 → Through tunnel · rule example.com.",
+    "Tunnel stopped. The system proxy was restored."
+  ],
+  "scutilActive" : {
+    "ExceptionsList" : "<array> {",
+    "FTPPassive" : "1",
+    "HTTPEnable" : "1",
+    "HTTPPort" : "55077",
+    "HTTPProxy" : "127.0.0.1",
+    "HTTPSEnable" : "1",
+    "HTTPSPort" : "55077",
+    "HTTPSProxy" : "127.0.0.1",
+    "ProxyAutoConfigEnable" : "0",
+    "ProxyAutoDiscoveryEnable" : "0",
+    "SOCKSEnable" : "1",
+    "SOCKSPort" : "55077",
+    "SOCKSProxy" : "127.0.0.1"
+  },
+  "scutilAfter" : {
+    "ExceptionsList" : "<array> {",
+    "FTPPassive" : "1",
+    "HTTPEnable" : "0",
+    "HTTPSEnable" : "0",
+    "ProxyAutoConfigEnable" : "0",
+    "ProxyAutoDiscoveryEnable" : "0",
+    "SOCKSEnable" : "0"
+  },
+  "scutilBefore" : {
+    "ExceptionsList" : "<array> {",
+    "FTPPassive" : "1",
+    "HTTPEnable" : "0",
+    "HTTPSEnable" : "0",
+    "ProxyAutoConfigEnable" : "0",
+    "ProxyAutoDiscoveryEnable" : "0",
+    "SOCKSEnable" : "0"
+  },
+  "service" : "Wi-Fi",
+  "sshChildPIDsBeforeDisconnect" : [
+    5027
+  ],
+  "sshChildPIDsBeforeKill" : [
+    4973
+  ],
+  "stateAfterConnect" : "connected",
+  "stateAfterTunnelLoss" : "offline: SSH connection closed.",
+  "statsAfterAdd" : {
+    "blocked" : 0,
+    "bytesIn" : "9819",
+    "bytesOut" : "1170",
+    "direct" : 1,
+    "failed" : 0,
+    "tunnel" : 2
+  },
+  "statsAfterFirstTunnel" : {
+    "blocked" : 0,
+    "bytesIn" : "4903",
+    "bytesOut" : "585",
+    "direct" : 0,
+    "failed" : 0,
+    "tunnel" : 1
+  },
+  "statsAfterKill" : {
+    "blocked" : 2,
+    "bytesIn" : "14732",
+    "bytesOut" : "1755",
+    "direct" : 3,
+    "failed" : 0,
+    "tunnel" : 3
+  },
+  "statsAfterUnlisted" : {
+    "blocked" : 0,
+    "bytesIn" : "4903",
+    "bytesOut" : "585",
+    "direct" : 1,
+    "failed" : 0,
+    "tunnel" : 1
+  },
+  "success" : true,
+  "systemProxyPythonHelper" : {
+    "status" : 0,
+    "stderr" : "",
+    "stdout" : "200\n"
+  }
+}
