@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>SSHeer</RootNamespace>
+    <AssemblyName>SSHeer</AssemblyName>
+    <StartupObject>SSHeer.Program</StartupObject>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.1</FileVersion>
+    <AssemblyVersion>1.0.0.1</AssemblyVersion>
+    <Product>SSHeer</Product>
+    <AssemblyTitle>SSHeer</AssemblyTitle>
+    <Company>SSHeer authors</Company>
+    <Copyright>Copyright © 2026 SSHeer authors</Copyright>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SSHeer.Core\SSHeer.Core.csproj" />
+    <Resource Include="Assets\app.ico" />
+  </ItemGroup>
+
+</Project>

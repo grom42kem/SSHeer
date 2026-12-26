@@ -8,6 +8,8 @@ A native macOS app that connects to your SSH server with a key, routes traffic p
 
 The app is built for macOS 14+, uses only system tools (`/usr/bin/ssh` and `/usr/sbin/networksetup`), and has no third-party runtime dependencies.
 
+> **Windows version:** a native C#/.NET 8 WPF port lives in [`windows/`](windows/README.md) ([Russian](windows/README_RU.md)). It keeps the same per-app routing, site rules, leak protection, themes, languages and SSH guide, adapted to the Windows system proxy (WinINet), Windows OpenSSH and Windows application discovery. The macOS sources in this repository are unchanged. Prebuilt Windows packages (installer and portable ZIP) are published on [GitHub Releases](https://github.com/grom42kem/SSHeer/releases).
+
 ## Features
 
 - **Per-application routing.** Every selected application has its own mode:
@@ -256,5 +258,9 @@ Artifacts: [`docs/verification/full-e2e.json`](docs/verification/full-e2e.json) 
 - `docs/` — localized screenshots and verification artifacts.
 
 Tested on macOS 27.2.1, Apple Silicon (arm64), 25 December 2026.
+
+## License
+
+SSHeer is distributed under the **MIT License**: you may use, copy, modify and distribute it freely, including commercially and as part of other products, provided the copyright and permission notices are retained. See [LICENSE](LICENSE) and the Russian translation in [LICENSE_RU.md](LICENSE_RU.md).
 
 [Русская версия README](README_RU.md)

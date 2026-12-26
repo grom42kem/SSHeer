@@ -40,3 +40,12 @@ id_ed25519
 *.swp
 *~
 !docs/verification/*.log
+
+# Windows / .NET
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+.vs/
+*.suo
+windows/.tools/

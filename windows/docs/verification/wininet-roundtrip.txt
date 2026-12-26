@@ -1,0 +1,5 @@
+﻿WinINet apply/restore verification - 2026-12-25T08:04:19.2522387+07:00
+before: flags=0x1 proxy='192.168.50.10:8080' bypass='' pac=''
+applied: flags=0x3 proxy='http=127.0.0.1:45999;https=127.0.0.1:45999;socks=127.0.0.1:45999' bypass='127.0.0.1;localhost;[::1]' pac=''
+after: flags=0x1 proxy='192.168.50.10:8080' bypass='' pac=''
+RESTORED_EXACT=true
